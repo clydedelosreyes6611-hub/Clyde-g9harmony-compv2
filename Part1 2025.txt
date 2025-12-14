@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Tech Expo 2025</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- LINK TO EXTERNAL CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- POSTER / HERO SECTION -->
+  <section class="poster">
+    <div class="poster-overlay"></div>
+    <div class="poster-content">
+      <h1>TECH EXPO 2025</h1>
+      <p>Discover. Innovate. Create.</p>
+      <a href="#details" class="poster-btn">Learn More</a>
+    </div>
+  </section>
+
+  <!-- DETAILS SECTION -->
+  <section class="details" id="details">
+    <h2>Event Information</h2>
+    <p><strong>Date:</strong> April 10, 2025</p>
+    <p><strong>Venue:</strong> School Gymnasium</p>
+    <p><strong>Entry:</strong> Free Admission</p>
+    <a href="#" class="poster-btn small">Register Now</a>
+  </section>
+
+  <!-- MEDIA SECTION -->
+  <section class="media">
+    <h2>Preview</h2>
+    <img src="expo.jpg" alt="Technology Expo">
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>Contact us: techexpo@email.com</p>
+    <p>Follow us on social media</p>
+  </footer>
+
+</body>
+</html>

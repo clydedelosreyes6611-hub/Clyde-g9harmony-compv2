@@ -1,0 +1,99 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background-color: #f2f2f2;
+}
+
+/* POSTER SECTION */
+.poster {
+  height: 100vh;
+  background: url("poster-bg.jpg") center / cover no-repeat;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.poster-overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.65);
+}
+
+.poster-content {
+  position: relative;
+  text-align: center;
+  color: white;
+}
+
+.poster-content h1 {
+  font-size: 4rem;
+  letter-spacing: 2px;
+}
+
+.poster-content p {
+  font-size: 1.4rem;
+  margin: 15px 0 25pxt
+}
+
+.poster-btn {
+  padding: 14px 30px;
+  background-color: #ff006e;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 6px;
+}
+
+.poster-btn:hover {
+  background-color: #d1005a;
+}
+
+.small {
+  font-size: 0.9rem;
+}
+
+/* DETAILS SECTION */
+.details {
+  padding: 60px 20px;
+  text-align: center;
+  background-color: white;
+}
+
+.details h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.details p {
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+}
+
+/* MEDIA SECTION */
+.media {
+  padding: 60px 20px;
+  text-align: center;
+  background-color: #e6e6e6;
+}
+
+.media img {
+  width: 80%;
+  max-width: 600px;
+  margin-top: 20px;
+  border-radius: 10px;
+}
+
+/* FOOTER */
+.footer {
+  background-color: #111;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
